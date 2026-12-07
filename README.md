@@ -28,7 +28,7 @@ Block your shot on a 3D stage with your fingers, then let Claude turn the exact 
 - **Claude Code:**
 
   ```
-  /plugin install camera-layout-kit --marketplace YOUR-GITHUB-ID/camera-layout-kit
+  /plugin install camera-layout-kit --marketplace mcred1594-tech/camera-layout-kit
   ```
 
 ## How to use
