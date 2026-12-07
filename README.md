@@ -1,6 +1,8 @@
 # Camera Layout Kit
 
-Block your shot on a 3D stage with your fingers, then let Claude turn the exact camera angle, lens and character placement into an image prompt. Describing "slightly above, from behind on the left, wide-angle" in words is where image models most often go wrong. This kit replaces guessing with measured values, so you burn fewer credits on retries.
+**Get the exact camera angle you want from any AI image tool.** Block your shot on a free 3D stage with your fingers, press **Save → Prompt**, and paste the result into Midjourney, ChatGPT, Gemini, Higgsfield or any other image generator. No install needed for the stage: [open it here](https://mcred1594-tech.github.io/camera-layout-stage/) (English and Korean).
+
+With the Claude plugin, Claude also fills in poses, hands and proportions, stops faces from appearing on the back of a head, and picks a cheap model to draw one sample first.
 
 ## Why use it
 
@@ -41,9 +43,9 @@ The stage itself is a web page hosted at https://mcred1594-tech.github.io/camera
 ## Requirements
 
 - Claude with skills enabled (Claude apps or Claude Code).
-- The Higgsfield connector is needed for generating images directly. Without it, you can still use the stage and copy the prompt into any image tool.
+- Works with any image tool: copy the combined prompt from the stage. The Higgsfield connector is only needed if you want Claude to generate the images for you.
 
 ## Notes
 
-- The stage interface and skill instructions are currently written in Korean. Prompts are produced in English.
+- The stage works in English and Korean (switch with the button at the bottom). Prompts are always produced in English.
 - License: MIT
