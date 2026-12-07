@@ -1,0 +1,13 @@
+{
+  "name": "jobdastory",
+  "owner": {
+    "name": "jobdastory"
+  },
+  "plugins": [
+    {
+      "name": "camera-layout-kit",
+      "source": "./",
+      "description": "3D shot-blocking stage + pose-safe prompts for AI images."
+    }
+  ]
+}
