@@ -20,7 +20,7 @@ Block your shot on a 3D stage with your fingers, then let Claude turn the exact 
 | `camera-layout-prompt` | Opens the 3D layout stage and turns a saved layout into a prompt, then generates with an affordable model |
 | `higgsfield-pose-prompt` | Pose and proportion rules: body map, joint limits, hand shapes, visible-side rules and a pre-generation checklist |
 
-`skills/camera-layout-prompt/assets/layout-tool.html` is the stage itself: a single HTML page that uses three.js from cdnjs.
+The stage itself is a web page hosted at https://mcred1594-tech.github.io/camera-layout-stage/ (source: [camera-layout-stage](https://github.com/mcred1594-tech/camera-layout-stage)).
 
 ## Install
 
